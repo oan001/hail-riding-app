@@ -2,6 +2,18 @@
 
 A Flutter rider app for a ride-hailing service, built for the Senior Flutter Developer take-home assessment. It covers the whole rider journey, from choosing a pickup to rating the driver. It runs fully offline against an in-process mock backend: a REST API, a WebSocket and a scripted driver simulation. Nothing is needed to try it except Flutter.
 
+## Demo
+
+This is a full ride, recorded on the iOS simulator with the simulation running at 2× speed. The rider picks a destination, compares ride types, confirms and requests. The app then finds a driver, the driver drives to the pickup, the trip runs, and it ends on the fare summary and rating.
+
+<p align="center">
+  <img src="docs/recording/ride_flow.gif" alt="Ride booking flow" width="280">
+</p>
+
+[▶ Watch the full-quality recording (MP4, 1 min)](docs/recording/ride_flow.mp4)
+
+## Screenshots
+
 | Home | Ride options | Confirm | Searching |
 |---|---|---|---|
 | ![Home](docs/screenshots/01_home.png) | ![Options](docs/screenshots/02_ride_options.png) | ![Confirm](docs/screenshots/03_confirm.png) | ![Searching](docs/screenshots/04_searching.png) |
@@ -14,15 +26,16 @@ A Flutter rider app for a ride-hailing service, built for the Senior Flutter Dev
 
 ## Contents
 
-1. [Setup](#setup)
-2. [Environment configuration](#environment-configuration)
-3. [Architecture](#architecture)
-4. [Preventing duplicate and inconsistent state](#preventing-duplicate-and-inconsistent-state)
-5. [Edge cases](#edge-cases)
-6. [API documentation](#api-documentation)
-7. [Tests](#tests)
-8. [Known limitations](#known-limitations)
-9. [AI tools disclosure](#ai-tools-disclosure)
+1. [Demo](#demo) and [Screenshots](#screenshots)
+2. [Setup](#setup)
+3. [Environment configuration](#environment-configuration)
+4. [Architecture](#architecture)
+5. [Preventing duplicate and inconsistent state](#preventing-duplicate-and-inconsistent-state)
+6. [Edge cases](#edge-cases)
+7. [API documentation](#api-documentation)
+8. [Tests](#tests)
+9. [Known limitations](#known-limitations)
+10. [AI tools disclosure](#ai-tools-disclosure)
 
 ---
 
